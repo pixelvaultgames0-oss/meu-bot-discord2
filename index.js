@@ -33,8 +33,8 @@ client.on("messageCreate", async (message) => {
 
     const embed = new EmbedBuilder()
         .setColor("#5e17eb")
-        .setTitle("📩 Suporte - Abrir Ticket")
-        .setDescription("Ticket Suporte
+        .setTitle("📩 Suporte - "Abrir Ticket")
+        .setDescription("Ticket Suporte")
 Por favor, preencha suas informações corretamente e descreva sua dúvida ou problema da forma mais clara possível.
 Após abrir o ticket, aguarde a nossa equipe entrar em contato para dar continuidade ao atendimento.
 Respondemos o mais rápido possível!")
